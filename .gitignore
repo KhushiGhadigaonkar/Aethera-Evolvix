@@ -1,0 +1,15 @@
+﻿node_modules/
+.next/
+out/
+dist/
+target/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+!.env.example
+.idea/
+.vscode/
